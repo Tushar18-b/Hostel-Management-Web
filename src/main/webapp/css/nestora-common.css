@@ -1,0 +1,24 @@
+
+/* Nestora common dashboard navigation */
+.nestora-dashboard-nav {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 17px;
+    margin-bottom: 22px;
+    background: linear-gradient(135deg, #eeeaff, #e8edff);
+    color: #6256cf;
+    border: 1px solid #ded9ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all .2s ease;
+}
+
+.nestora-dashboard-nav:hover {
+    background: linear-gradient(135deg, #6256cf, #7868e8);
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 14px rgba(98,86,207,.2);
+}
