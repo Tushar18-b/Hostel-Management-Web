@@ -49,3 +49,4 @@ backup_before_employee_payroll/
 *.sql
 *.dump
 *.bak
+*.pem

@@ -1,0 +1,9 @@
+
+target/
+.idea/
+.git/
+*.sql
+*.pem
+*_SafetyBackup/
+.env
+
